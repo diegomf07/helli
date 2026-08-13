@@ -49,6 +49,13 @@ public final class DluxeManagerApplication {
                 services,
                 quotes,
                 workOrders,
+                createCustomer,
+                updateCustomer,
+                deleteCustomer,
+                createVehicle,
+                createService,
+                createQuote,
+                convertQuoteToWorkOrder,
                 generateSummary
         );
         console.run(args);
